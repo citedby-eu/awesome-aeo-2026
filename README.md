@@ -4,14 +4,14 @@ Free, checked resources for making a website readable by AI answers (ChatGPT, Cl
 
 Every link was checked on **8 December 2026** with `scripts/check_links.py`. W3C and EUR-Lex refuse some scripted clients (HTTP 403 or a bot check) but open in a browser; the W3C pages returned 200 to `curl`. Nothing here promises a mention or a ranking: nobody controls what an assistant shows. These are the sources that tell you what the crawlers do and how to stay readable.
 
-Maintained by [CitedBy](https://citedby.eu/?utm_source=github&utm_medium=oss&utm_campaign=awesome-aeo-2026). Our own entries are marked *(CitedBy)*. Add yours: see [CONTRIBUTING.md](CONTRIBUTING.md).
+Maintained by [CitedBy](https://citedby.eu/?utm_source=github&utm_medium=referral&utm_campaign=citedbycheck_202612&utm_content=awesome_01). Our own entries are marked *(CitedBy)*. Add yours: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Contents:** [Start here](#start-here-60-seconds) · [Crawler documentation](#crawler-documentation-from-the-vendors) · [Standards](#standards-and-protocols) · [Structured data](#structured-data) · [Open-source tools](#open-source-tools) · [Data and research](#data-and-research) · [Accessibility and the EAA](#accessibility-and-the-european-accessibility-act) · [Español](#español) · [Français](#français) · [Deutsch](#deutsch) · [Nederlands](#nederlands)
 
 ## Start here (60 seconds)
 1. Open `yoursite.com/robots.txt`. Look for the search bots: `OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`, `Bingbot`. A `Disallow: /` for any of them means that engine cannot fetch your page when someone asks about you.
 2. View source on your home page. If your text is not in it, a crawler that does not run JavaScript may not see it.
-3. Run the free check: [citedby-check](https://github.com/OWNER/citedby-check) *(CitedBy)*, `python3 citedby_check.py yoursite.com`, MIT, no sign-up.
+3. Run a free check on your own site: `npx github:citedby-eu/citedby-check yoursite.com` ([citedby-check](https://github.com/citedby-eu/citedby-check), a CLI and GitHub Action), or give the [ai-search-skills](https://github.com/citedby-eu/ai-search-skills) to your coding agent (`npx skills add citedby-eu/ai-search-skills`). Both MIT, no account.
 
 ## Crawler documentation (from the vendors)
 - [Overview of OpenAI crawlers](https://platform.openai.com/docs/bots): `OAI-SearchBot`, `GPTBot` and `ChatGPT-User` do different jobs.
@@ -35,7 +35,8 @@ Maintained by [CitedBy](https://citedby.eu/?utm_source=github&utm_medium=oss&utm
 
 ## Open-source tools
 - [OpenAEO](https://github.com/wespreadjam/openaeo) by Jam (MIT): an agent skill that finds what buyers ask AI, which competitors get recommended and what AI gets wrong. Method credit to them.
-- [citedby-check](https://github.com/OWNER/citedby-check) *(CitedBy, MIT)*: crawler access, llms.txt, JSON-LD, answer-readiness and an EAA quick scan for one site, with no score.
+- [ai-search-skills](https://github.com/citedby-eu/ai-search-skills) *(CitedBy, MIT)*: eight agent skills with stdlib scripts: crawler access with a verdict per bot, llms.txt, JSON-LD, citation probe and gap, brand-answer audit, and an EAA quick scan.
+- [citedby-check](https://github.com/citedby-eu/citedby-check) *(CitedBy, MIT)*: one command or GitHub Action that reads your site the way a crawler without JavaScript does.
 - [axe-core](https://github.com/dequelabs/axe-core): the accessibility rules engine behind most automated WCAG tools.
 
 ## Data and research
@@ -48,7 +49,7 @@ Since 28 June 2025 the EAA applies to online shops that sell to consumers in the
 - [European Accessibility Act, European Commission](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en).
 - [WCAG 2.1](https://www.w3.org/TR/WCAG21/) and [WCAG 2.2](https://www.w3.org/TR/WCAG22/) (W3C).
 - [EN 301 549 (ETSI)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf): the European standard the EAA points to.
-- [EAA accessibility audit for online shops](https://citedby.eu/eaa) *(CitedBy)*: every finding with its fix.
+- [EAA accessibility audit for online shops](https://citedby.eu/eaa?utm_source=github&utm_medium=referral&utm_campaign=citedbycheck_202612&utm_content=awesome_02) *(CitedBy)*: every finding with its fix.
 
 ---
 
