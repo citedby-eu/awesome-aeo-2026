@@ -38,6 +38,7 @@ Maintained by [CitedBy](https://citedby.eu/?utm_source=github&utm_medium=referra
 - [ai-search-skills](https://github.com/citedby-eu/ai-search-skills) *(CitedBy, MIT)*: eight agent skills with stdlib scripts: crawler access with a verdict per bot, llms.txt, JSON-LD, citation probe and gap, brand-answer audit, and an EAA quick scan.
 - [citedby-check](https://github.com/citedby-eu/citedby-check) *(CitedBy, MIT)*: one command or GitHub Action that reads your site the way a crawler without JavaScript does.
 - [axe-core](https://github.com/dequelabs/axe-core): the accessibility rules engine behind most automated WCAG tools.
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer): MIT-licensed Claude Code plugin for site audits, structured data and AI-search readiness checks (Akii Technologies, vendor).
 
 ## Data and research
 - [EU AI-Access Index: AI crawler permissions in Europe](https://citedby.eu/data/ai-access-index) *(CitedBy)*: how European sites set robots.txt for AI bots, with the method on the page.
